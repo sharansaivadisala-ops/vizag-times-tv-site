@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101e2a">
+  <meta name="description" content="Vizag Times TV — stories, people and moments from Vizag and beyond.">
+  <title>Vizag Times TV — Stories that stay with you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Vizag Times TV home"><span class="brand-mark">VT</span><span class="brand-name">VIZAG TIMES<span class="brand-tv">TV</span><small>NEWS · PEOPLE · CULTURE</small></span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#stories">Stories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="header-contact" href="#contact">Get in touch <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> YOUR CITY, YOUR STORIES</div>
+        <h1>Vizag, told<br>through <em>your eyes.</em></h1>
+        <p>Stories, people and moments from Visakhapatnam and beyond. Explore the work of Vizag Times TV.</p>
+        <a class="button button-light" href="#stories">Explore our stories <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="hero-stamp">VIZAG<br><span>✳</span><br>AND BEYOND</div><div class="wave wave-one"></div><div class="wave wave-two"></div><div class="hero-caption">A city with a story to tell.</div></div>
+      <div class="hero-foot"><span>INDEPENDENT LOCAL MEDIA</span><span>EST. VIZAG · ANDHRA PRADESH</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro" id="about"><div class="section-kicker">A LITTLE ABOUT US <span>01 / 03</span></div><div class="intro-content"><h2>Stories worth<br><em>stopping for.</em></h2><div><p>From the big moments to the everyday ones, we bring you closer to the people and places shaping our city. Browse our latest coverage, discover a story, and get in touch.</p><a class="text-link" href="#contact">Work with us <span>↗</span></a></div></div></section>
+
+    <section class="stories" id="stories"><div class="section-heading"><div><div class="section-kicker">THE LATEST <span>02 / 03</span></div><h2>Stories & <em>coverage</em></h2></div><p>Browse the work by category.<br>Click a story to read more.</p></div>
+      <div class="filters" role="group" aria-label="Filter stories by category" id="filters"></div>
+      <div class="story-grid" id="story-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><div class="empty-icon">✳</div><h3>Your stories will live here.</h3><p>Add your first article and cover photo in <code>articles.js</code>, then it will appear on this page.</p></div>
+      <div class="stories-foot"><span id="story-count">0 STORIES</span><span>MORE STORIES COMING SOON</span></div>
+    </section>
+
+    <section class="contact" id="contact"><div class="section-kicker">LET'S TALK <span>03 / 03</span></div><div class="contact-layout"><h2>Have a story<br>for <em>us?</em></h2><div class="contact-copy"><p>Have a tip, a collaboration in mind, or just want to say hello? We’d love to hear from you.</p><a class="button button-dark" id="phone-link" href="#">Call us <span>↗</span></a></div></div><div class="social-links" id="social-links"></div></section>
+  </main>
+  <footer><a class="footer-brand" href="#home">VIZAG TIMES <b>TV</b></a><span>© <span id="year"></span> Vizag Times TV · Visakhapatnam, India</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <dialog id="story-dialog" class="story-dialog"><button class="dialog-close" aria-label="Close story">×</button><div id="dialog-content"></div></dialog>
+  <script src="articles.js"></script><script src="app.js"></script>
+</body>
+</html>
